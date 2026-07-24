@@ -1,0 +1,80 @@
+export const categories = [
+  {
+    id: 'sunglasses',
+    name: 'Sunglasses',
+    slug: 'sunglasses',
+    description: 'High-end UV protection and style',
+    image: 'https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=600&q=80',
+    count: 142,
+  },
+  {
+    id: 'computer-glasses',
+    name: 'Computer Glasses',
+    slug: 'computer-glasses',
+    description: 'Blue light protection for digital screens',
+    image: 'https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=600&q=80',
+    count: 98,
+  },
+  {
+    id: 'reading-glasses',
+    name: 'Reading Glasses',
+    slug: 'reading-glasses',
+    description: 'Crisp and clear reading optics',
+    image: 'https://images.unsplash.com/photo-1591076482161-42ce6da69f67?auto=format&fit=crop&w=600&q=80',
+    count: 64,
+  },
+  {
+    id: 'sports-glasses',
+    name: 'Sports Glasses',
+    slug: 'sports-glasses',
+    description: 'Durable & impact-resistant outdoor eyewear',
+    image: 'https://images.unsplash.com/photo-1508296695146-257a814070b4?auto=format&fit=crop&w=600&q=80',
+    count: 36,
+  },
+  {
+    id: 'accessories',
+    name: 'Accessories',
+    slug: 'accessories',
+    description: 'Premium cases, chains, and cleaner kits',
+    image: 'https://images.unsplash.com/photo-1614715838608-dd527c46231d?auto=format&fit=crop&w=600&q=80',
+    count: 24,
+  },
+];
+
+export const faceShapes = [
+  {
+    id: 'round',
+    name: 'Round Face',
+    description: 'Select rectangular or square frames to add structure',
+    image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80',
+    recommended: 'Rectangular, Square, Wayfarer',
+  },
+  {
+    id: 'oval',
+    name: 'Oval Face',
+    description: 'Most frames look great. Try geometric or aviator designs',
+    image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80',
+    recommended: 'Aviator, Round, Rectangle',
+  },
+  {
+    id: 'square',
+    name: 'Square Face',
+    description: 'Round or oval frames soften strong facial angles',
+    image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80',
+    recommended: 'Round, Oval, Cat-Eye',
+  },
+  {
+    id: 'heart',
+    name: 'Heart Face',
+    description: 'Cat-eye or round frames look best to balance the chin',
+    image: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80',
+    recommended: 'Cat-Eye, Aviator, Round',
+  },
+  {
+    id: 'diamond',
+    name: 'Diamond Face',
+    description: 'Oval or rimless frames soften prominent cheekbones',
+    image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80',
+    recommended: 'Oval, Rimless, Wayfarer',
+  },
+];

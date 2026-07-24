@@ -1,0 +1,38 @@
+export const testimonials = [
+  {
+    id: 1,
+    name: 'Aanya Sharma',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80',
+    rating: 5,
+    role: 'Verified Buyer',
+    product: 'Classic Wayfarer Black',
+    comment: 'The fit is absolutely perfect! The gold accents feel very premium and the lens clarity is exceptional. Will definitely buy again.',
+  },
+  {
+    id: 2,
+    name: 'Rohan Verma',
+    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80',
+    rating: 5,
+    role: 'Fashion Blogger',
+    product: 'Hexagonal Blue Light Shield',
+    comment: 'Minimal design, lightweight, and reduces eye strain after long coding sessions. The anti-glare coating is top notch.',
+  },
+  {
+    id: 3,
+    name: 'Priya Patel',
+    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80',
+    rating: 5,
+    role: 'Verified Buyer',
+    product: 'Prada Aviator Gold',
+    comment: 'Extremely elegant. It came in a beautiful leather case with a premium cleaning kit. Worth every rupee!',
+  },
+  {
+    id: 4,
+    name: 'Kabir Mehta',
+    avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80',
+    rating: 4,
+    role: 'Product Designer',
+    product: 'Gentle Monster Round Frame',
+    comment: 'Futuristic design and solid acetate frames. The weight distribution is excellent, meaning no painful marks on the nose.',
+  },
+];

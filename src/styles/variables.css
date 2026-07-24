@@ -1,0 +1,15 @@
+:root {
+  --color-primary: #111111;
+  --color-secondary: #FFFFFF;
+  --color-accent: #D4AF37;
+  --color-light-gray: #F8F8F8;
+  --color-border: #ECECEC;
+  --color-text: #333333;
+  --color-text-muted: #777777;
+
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
