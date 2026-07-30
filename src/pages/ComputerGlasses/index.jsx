@@ -483,7 +483,7 @@ export default function ComputerGlasses() {
                 {Array(6)
                   .fill(0)
                   .map((_, idx) => (
-                    <div key={idx} className="border border-border rounded-2xl overflow-hidden bg-white p-4 space-y-4 animate-pulse">
+                    <div key={idx} className="rounded-2xl overflow-hidden bg-white p-4 space-y-4 animate-pulse">
                       <div className="aspect-square bg-light-gray rounded-xl w-full" />
                       <div className="space-y-2">
                         <div className="h-3 bg-gray-200 rounded w-1/3" />
@@ -508,7 +508,7 @@ export default function ComputerGlasses() {
                   return (
                     <div
                       key={product.id}
-                      className="group border border-border rounded-2xl overflow-hidden bg-white shadow-xs hover:shadow-lg transition-all flex flex-col justify-between"
+                      className="group rounded-2xl overflow-hidden bg-white shadow-xs hover:shadow-lg transition-all flex flex-col justify-between"
                     >
                       {/* Visual Image container */}
                       <div className="aspect-square bg-light-gray relative overflow-hidden flex items-center justify-center p-4">

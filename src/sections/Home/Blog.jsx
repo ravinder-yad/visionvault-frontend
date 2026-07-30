@@ -21,7 +21,7 @@ export default function Blog() {
           {blogs.map((post) => (
             <article
               key={post.id}
-              className="group bg-white border border-border rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between"
+              className="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between"
             >
               {/* Cover Image */}
               <div className="aspect-[16/10] overflow-hidden bg-light-gray relative">

@@ -27,7 +27,7 @@ export default function Categories() {
               className="group flex flex-col items-center text-center"
             >
               {/* Image box */}
-              <div className="w-full aspect-square overflow-hidden rounded-2xl bg-light-gray mb-4 border border-border transition-all duration-300 group-hover:border-accent group-hover:shadow-md relative">
+              <div className="w-full aspect-square overflow-hidden rounded-2xl bg-light-gray mb-4 transition-all duration-300 group-hover:shadow-md relative">
                 <img
                   src={cat.image}
                   alt={cat.name}

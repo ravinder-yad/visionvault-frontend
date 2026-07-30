@@ -233,7 +233,7 @@ export default function Shop() {
                 {Array(6)
                   .fill(0)
                   .map((_, idx) => (
-                    <div key={idx} className="border border-border rounded-2xl overflow-hidden bg-white p-4 space-y-4 animate-pulse">
+                    <div key={idx} className="rounded-2xl overflow-hidden bg-white p-4 space-y-4 animate-pulse">
                       <div className="aspect-square bg-light-gray rounded-xl w-full" />
                       <div className="space-y-2">
                         <div className="h-3 bg-gray-200 rounded w-1/3" />

@@ -399,7 +399,7 @@ export default function BrandsPage() {
               return (
                 <div
                   key={product.id}
-                  className="group border border-border rounded-2xl overflow-hidden bg-white shadow-xs hover:shadow-lg transition-all flex flex-col justify-between"
+                  className="group rounded-2xl overflow-hidden bg-white shadow-xs hover:shadow-lg transition-all flex flex-col justify-between"
                 >
                   <div className="aspect-square bg-light-gray relative overflow-hidden flex items-center justify-center p-4">
                     

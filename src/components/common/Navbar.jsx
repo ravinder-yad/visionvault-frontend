@@ -59,26 +59,26 @@ export default function Navbar() {
       <header
         className={`w-full z-40 sticky top-0 transition-all duration-300 ${
           isSticky
-            ? 'bg-white/85 backdrop-blur-md shadow-sm border-b border-border/70'
-            : 'bg-white border-b border-border'
+            ? 'bg-white/90 backdrop-blur-md shadow-md border-b border-gray-200'
+            : 'bg-white border-b border-gray-200'
         }`}
       >
         {/* ROW 1: Branding, Centered Search & Right Action Icons */}
-        <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between">
           {/* Left: Mobile Trigger & Logo */}
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-1.5 sm:gap-4">
             <button
               onClick={() => setMobileMenuOpen(true)}
               className="lg:hidden text-primary hover:text-accent p-1 cursor-pointer"
               aria-label="Open sidebar"
             >
-              <IoMenuOutline size={26} />
+              <IoMenuOutline className="w-5.5 h-5.5 sm:w-[26px] sm:h-[26px]" />
             </button>
             <Link
               to="/"
-              className="text-2xl font-serif font-black tracking-widest text-primary flex items-center gap-2 group"
+              className="text-sm min-w-0 min-[350px]:text-base sm:text-2xl font-serif font-black tracking-widest text-primary flex items-center gap-1 sm:gap-2 group"
             >
-              <IoGlassesOutline className="text-accent group-hover:rotate-12 transition-transform duration-300" size={28} />
+              <IoGlassesOutline className="text-accent group-hover:rotate-12 transition-transform duration-300 w-5.5 h-5.5 sm:w-7 sm:h-7" />
               <span>VISIONVAULT</span>
             </Link>
           </div>
@@ -95,14 +95,14 @@ export default function Navbar() {
           </div>
 
           {/* Right: Actions (Login -> Wishlist -> Cart -> Account) */}
-          <div className="flex items-center gap-5 font-sans">
+          <div className="flex items-center gap-2.5 sm:gap-5 font-sans">
             {/* Search Trigger for Mobile */}
             <button
               onClick={openSearch}
               className="md:hidden text-primary hover:text-accent p-1 cursor-pointer"
               aria-label="Search"
             >
-              <IoSearchOutline size={22} />
+              <IoSearchOutline className="w-5 h-5 sm:w-[22px] sm:h-[22px]" />
             </button>
 
             {/* Login Link (Only if not logged in) */}
@@ -122,7 +122,7 @@ export default function Navbar() {
               className="relative text-primary hover:text-accent p-1 transition-colors cursor-pointer"
               aria-label="Wishlist"
             >
-              <IoHeartOutline size={22} />
+              <IoHeartOutline className="w-5 h-5 sm:w-[22px] sm:h-[22px]" />
               {wishlistItems.length > 0 && (
                 <span className="absolute -top-1.5 -right-1.5 bg-accent text-primary text-[9px] font-black w-4.5 h-4.5 rounded-full flex items-center justify-center animate-fade-in shadow-sm">
                   {wishlistItems.length}
@@ -136,7 +136,7 @@ export default function Navbar() {
               className="relative text-primary hover:text-accent p-1 transition-colors cart-icon-bounce cursor-pointer"
               aria-label="Cart"
             >
-              <IoCartOutline size={22} />
+              <IoCartOutline className="w-5 h-5 sm:w-[22px] sm:h-[22px]" />
               {totalItems > 0 && (
                 <span className="absolute -top-1.5 -right-1.5 bg-primary text-secondary text-[9px] font-black w-4.5 h-4.5 rounded-full flex items-center justify-center border border-secondary shadow-sm">
                   {totalItems}
@@ -228,7 +228,7 @@ export default function Navbar() {
         </div>
 
         {/* ROW 2: Mega Menu Navigation Bar (Desktop Only) */}
-        <nav className="hidden lg:block border-t border-border/50">
+        <nav className="hidden lg:block border-t border-gray-200/80">
           <div className="max-w-7xl mx-auto px-6 h-11 flex items-center justify-center relative">
             <ul className="flex items-center gap-10">
               {navLinks.map((link) => (

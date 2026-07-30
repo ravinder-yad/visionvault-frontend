@@ -52,7 +52,7 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative w-full h-[80vh] md:h-[88vh] bg-white overflow-hidden flex items-center border-b border-border font-sans">
+    <section className="relative w-full h-auto lg:h-[88vh] py-10 lg:py-0 bg-white overflow-hidden flex items-center border-b border-gray-200 font-sans">
       
       {/* Background Subtle Accent Gradients */}
       <div className="absolute inset-0 z-0 pointer-events-none">
@@ -105,11 +105,11 @@ export default function Hero() {
                 {slide.description}
               </p>
 
-              <div className="flex items-center justify-center lg:justify-start gap-4">
-                <Link to={slide.primaryBtnLink} className="btn-primary text-xs uppercase tracking-widest px-6 py-3.5">
+              <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3">
+                <Link to={slide.primaryBtnLink} className="btn-primary text-[10px] sm:text-xs uppercase tracking-widest px-4 sm:px-6 py-2.5 sm:py-3.5">
                   {slide.primaryBtnText}
                 </Link>
-                <Link to={slide.secondaryBtnLink} className="btn-secondary text-xs uppercase tracking-widest px-6 py-3.5">
+                <Link to={slide.secondaryBtnLink} className="btn-secondary text-[10px] sm:text-xs uppercase tracking-widest px-4 sm:px-6 py-2.5 sm:py-3.5">
                   {slide.secondaryBtnText}
                 </Link>
               </div>

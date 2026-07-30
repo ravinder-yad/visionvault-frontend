@@ -34,7 +34,7 @@ export default function ProductCard({ product, onQuickView }) {
 
   return (
     <div
-      className="group relative bg-white border border-border rounded-xl overflow-hidden transition-all duration-300 hover:shadow-xl hover:border-gray-300 font-sans flex flex-col justify-between"
+      className="group relative bg-white rounded-xl overflow-hidden transition-all duration-300 hover:shadow-xl font-sans flex flex-col justify-between"
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
     >

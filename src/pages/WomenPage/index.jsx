@@ -348,7 +348,7 @@ export default function WomenPage() {
                 {Array(6)
                   .fill(0)
                   .map((_, idx) => (
-                    <div key={idx} className="border border-stone-200 rounded-2xl overflow-hidden bg-white p-4 space-y-4 animate-pulse">
+                    <div key={idx} className="rounded-2xl overflow-hidden bg-white p-4 space-y-4 animate-pulse">
                       <div className="aspect-square bg-stone-50 rounded-xl w-full" />
                       <div className="space-y-2">
                         <div className="h-3 bg-stone-200 rounded w-1/3" />
@@ -373,7 +373,7 @@ export default function WomenPage() {
                   return (
                     <div
                       key={product.id}
-                      className="group border border-stone-200 rounded-2xl overflow-hidden bg-white shadow-xs hover:shadow-lg transition-all flex flex-col justify-between"
+                      className="group rounded-2xl overflow-hidden bg-white shadow-xs hover:shadow-lg transition-all flex flex-col justify-between"
                     >
                       {/* Image container */}
                       <div className="aspect-square bg-stone-50 relative overflow-hidden flex items-center justify-center p-4">
